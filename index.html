@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX-исследования для дизайнеров</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" id="header-logo"></a>
+      <nav class="header__nav" id="header-nav"></nav>
+      <button class="header__burger" id="burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu__inner" id="mobile-menu-inner"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title" id="hero-title"></h1>
+        <p class="hero__subtitle" id="hero-subtitle"></p>
+        <a class="btn btn--white hero__btn" id="hero-btn"></a>
+      </div>
+      <div class="hero__decor">
+        <div class="hero__star hero__star--1">&#10022;</div>
+        <div class="hero__star hero__star--2">&#10022;</div>
+        <div class="hero__star hero__star--3">&#10022;</div>
+      </div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee__track">
+        <span class="marquee__text">UX-ИССЛЕДОВАНИЯ + ПОЛЬЗОВАТЕЛЬСКИЙ ОПЫТ + ДИЗАЙН + ИНТЕРВЬЮ + ТЕСТИРОВАНИЕ + АНАЛИТИКА + UX-ИССЛЕДОВАНИЯ + ПОЛЬЗОВАТЕЛЬСКИЙ ОПЫТ + ДИЗАЙН + ИНТЕРВЬЮ + ТЕСТИРОВАНИЕ + АНАЛИТИКА +&nbsp;</span>
+      </div>
+    </div>
+
+    <section class="section section--light" id="for-whom">
+      <div class="container">
+        <h2 class="section__title" id="for-whom-title"></h2>
+        <p class="section__subtitle" id="for-whom-subtitle"></p>
+        <div class="cards-grid" id="for-whom-cards"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="skills">
+      <div class="container">
+        <h2 class="section__title section__title--light" id="skills-title"></h2>
+        <div class="skills-list" id="skills-list"></div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="program">
+      <div class="container">
+        <h2 class="section__title" id="program-title"></h2>
+        <div class="accordion" id="program-accordion"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="format">
+      <div class="container">
+        <h2 class="section__title section__title--light" id="format-title"></h2>
+        <p class="section__subtitle section__subtitle--light" id="format-subtitle"></p>
+        <div class="format-cards" id="format-cards"></div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="teachers">
+      <div class="container">
+        <h2 class="section__title" id="teachers-title"></h2>
+        <div class="carousel" id="teachers-carousel">
+          <button class="carousel__arrow carousel__arrow--prev" id="carousel-prev" aria-label="Назад">&#8592;</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carousel-track"></div>
+          </div>
+          <button class="carousel__arrow carousel__arrow--next" id="carousel-next" aria-label="Вперёд">&#8594;</button>
+        </div>
+        <div class="carousel__dots" id="carousel-dots"></div>
+        <p class="teachers__team" id="teachers-team"></p>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="pricing">
+      <div class="container">
+        <h2 class="section__title section__title--light" id="pricing-title"></h2>
+        <div class="pricing-cards" id="pricing-cards"></div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="faq">
+      <div class="container">
+        <h2 class="section__title" id="faq-title"></h2>
+        <div class="accordion accordion--faq" id="faq-accordion"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--logo">
+        <a href="#" class="footer__logo" id="footer-logo"></a>
+        <p class="footer__company" id="footer-company"></p>
+        <p class="footer__address" id="footer-address"></p>
+      </div>
+      <div class="footer__col footer__col--contacts">
+        <p id="footer-phone"></p>
+        <p id="footer-email"></p>
+        <p id="footer-inn"></p>
+        <p id="footer-ogrnip"></p>
+      </div>
+      <div class="footer__col footer__col--docs" id="footer-docs"></div>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal__overlay" id="modal-overlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modal-close" aria-label="Закрыть">&times;</button>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
